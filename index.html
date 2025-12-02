@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdu7hakim | VitaForce</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">VF</div>
+                <span>VitaForce</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Bosh sahifa</a></li>
+                <li><a href="#schedule">Jadval</a></li>
+                <li><a href="#trainers">Murabbiylar</a></li>
+                <li><a href="#nutrition">Ovqatlanish</a></li>
+                <li><a href="#tips">Maslahatlar</a></li>
+                <li><a href="#register">Ro'yxat</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle">🌙</button>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <video autoplay muted loop id="bg-video">
+            <source src="./bg-video.mp4" type="video/mp4">
+        </video>
+        <h1 class="added">VitaForce Fitness</h1>
+        <p class="added">Sog'lom hayot, kuchli tana - biz bilan o'zgarishingizni boshlang!</p>
+        <button class="cta-button added"
+            onclick="document.getElementById('register').scrollIntoView({behavior: 'smooth'})">
+            Hoziroq Boshlash
+        </button>
+    </section>
+
+    <!-- Schedule Section -->
+    <section class="container" id="schedule">
+        <h2 class="section-title">Mashg'ulot Jadvali</h2>
+        <div class="schedule-table">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Kun</th>
+                        <th>Vaqt</th>
+                        <th>Mashg'ulot</th>
+                        <th>Murabbiy</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Dushanba</td>
+                        <td>07:00 - 09:00</td>
+                        <td>Kuch mashqlari</td>
+                        <td>Sardor Ahmadov</td>
+                    </tr>
+                    <tr>
+                        <td>Dushanba</td>
+                        <td>18:00 - 20:00</td>
+                        <td>Kardio & Fitnes</td>
+                        <td>Nilufar Karimova</td>
+                    </tr>
+                    <tr>
+                        <td>Seshanba</td>
+                        <td>07:00 - 09:00</td>
+                        <td>Yoga & Stretching</td>
+                        <td>Madina Tursunova</td>
+                    </tr>
+                    <tr>
+                        <td>Chorshanba</td>
+                        <td>18:00 - 20:00</td>
+                        <td>Funktsional Trening</td>
+                        <td>Bekzod Rahimov</td>
+                    </tr>
+                    <tr>
+                        <td>Payshanba</td>
+                        <td>07:00 - 09:00</td>
+                        <td>CrossFit</td>
+                        <td>Sardor Ahmadov</td>
+                    </tr>
+                    <tr>
+                        <td>Juma</td>
+                        <td>18:00 - 20:00</td>
+                        <td>Pilates</td>
+                        <td>Nilufar Karimova</td>
+                    </tr>
+                    <tr>
+                        <td>Shanba</td>
+                        <td>09:00 - 12:00</td>
+                        <td>Maxsus Guruh</td>
+                        <td>Barcha murabbiylar</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Trainers Section -->
+    <section class="container" id="trainers">
+        <h2 class="section-title">Bizning Murabbiylar</h2>
+        <div class="card-grid">
+            <div class="card">
+                <div class="card-image">
+                    <img src="https://media.istockphoto.com/id/675179390/photo/muscular-trainer-writing-on-clipboard.jpg?s=612x612&w=0&k=20&c=9NKx1AwVMpPY0YBlk5H-hxx2vJSCu1Wc78BKRM9wFq0="
+                        alt="Sardor Ahmadov - Professional kuch mashqlari murabbiyasi, gym zalida mashq qildirish jarayonida">
+                </div>
+                <h3>Sardor Ahmadov</h3>
+                <p><strong>Tajriba:</strong> 10 yil</p>
+                <p><strong>Mutaxassislik:</strong> Kuch mashqlari, CrossFit, Boks</p>
+                <p>Milliy chempion, xalqaro sertifikatga ega professional murabbiy. 500+ mijozlar bilan ishlagan
+                    tajriba.</p>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="https://www.shutterstock.com/image-photo/portrait-smiling-healthy-personal-trainer-260nw-2601413111.jpg"
+                        alt="Nilufar Karimova - Ayollar fitness va kardio mashqlari mutaxassisi, guruh mashg'ulotini olib borish paytida">
+                </div>
+                <h3>Nilufar Karimova</h3>
+                <p><strong>Tajriba:</strong> 8 yil</p>
+                <p><strong>Mutaxassislik:</strong> Kardio, Aerobika, Fitnes</p>
+                <p>ACE sertifikatlangan murabbiy, ovqatlanish bo'yicha maslahatchi. Ayollar fitness dasturi mutaxassisi.
+                </p>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="https://t3.ftcdn.net/jpg/05/62/09/28/360_F_562092860_mWJBNRqTg4rarfoJaSdkaLlfy1dkrP33.jpg"
+                        alt="Madina Tursunova - Yoga va Pilates ustozasi, yoga pozasini namoyish etish paytida">
+                </div>
+                <h3>Madina Tursunova</h3>
+                <p><strong>Tajriba:</strong> 12 yil</p>
+                <p><strong>Mutaxassislik:</strong> Yoga, Pilates, Meditatsiya</p>
+                <p>Hindistonda ta'lim olgan, RYT-500 sertifikatlangan yoga ustozи. Holistik salomatlik yondashuvi.</p>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="https://www.shutterstock.com/image-photo/portrait-personal-trainer-standing-gym-260nw-2446730611.jpg"
+                        alt="Bekzod Rahimov - Funktsional trening va sport reabilitatsiya mutaxassisi, mijoz bilan mashq qilish paytida">
+                </div>
+                <h3>Bekzod Rahimov</h3>
+                <p><strong>Tajriba:</strong> 7 yil</p>
+                <p><strong>Mutaxassislik:</strong> Funktsional Trening, Sport Reabilitatsiyasi</p>
+                <p>Sport tibbiyoti mutaxassisi, NASM sertifikatlangan. Shikastlanishlardan keyin tiklanish dasturlari.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nutrition Section -->
+    <section class="container" id="nutrition">
+        <h2 class="section-title">Sog'lom Ovqatlanish Maslahatlari</h2>
+        <div class="card-grid">
+            <div class="card">
+                <div class="card-image">
+                    <img src="https://entirelynourished.com/wp-content/uploads/2023/09/fruits-good-for-the-heart-1024x787.jpeg"
+                        alt="Rangli meva va sabzavotlardan iborat muvozanatli dieta taomi, likopchada oqsil, uglevodlar va yog'lar">
+                </div>
+                <h3>Muvozanatli Dieta</h3>
+                <p>Kunlik ovqatlanishda oqsillar (30%), uglevodlar (40%), va yog'lar (30%) balansini saqlang. Har kuni
+                    kamida 5 xil rangdagi meva va sabzavotlar iste'mol qiling.</p>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="https://img.freepik.com/free-vector/isolated-glass-water_1368-2666.jpg?semt=ais_hybrid&w=740&q=80"
+                        alt="Toza suv shisha va stakan, sportzalda suv ichish jarayoni, sportchi suv ichmoqda">
+                </div>
+                <h3>Suv Ichish Rejimi</h3>
+                <p>Kuniga kamida 2-3 litr toza suv iching. Mashq qilishdan oldin va keyin suv ichishni unutmang.
+                    Suvsizlik mushaklarning charchoviga olib keladi.</p>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="https://www.shutterstock.com/image-photo/food-pie-chart-on-white-600nw-1899473431.jpg"
+                        alt="Oqsilli ovqatlar - tovuq go'shti, baliq, tuxum, loviya va yong'oqlar bir stolda">
+                </div>
+                <h3>Oqsillar Manbai</h3>
+                <p>Tovuq go'shti, baliq, tuxum, qo'ziqorin, loviya va yong'oqlar yaxshi oqsil manbalari. Mashqdan keyin
+                    30 daqiqa ichida oqsilli ovqat iste'mol qiling.</p>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="https://www.trainerize.me/articles/wp-content/uploads/2019/10/clock-made-of-food.jpg"
+                        alt="Soat bilan ovqatlanish jadvali, turli vaqtlarda tayyorlangan sog'lom ovqatlar">
+                </div>
+                <h3>Ovqatlanish Vaqti</h3>
+                <p>Kuniga 5-6 marta kichik portsiylarda ovqatlaning. Oxirgi ovqat uxlashdan 3 soat oldin bo'lishi kerak.
+                    Nonushta - kunning eng muhim ovqati!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Health Tips Section -->
+    <section class="container" id="tips">
+        <h2 class="section-title">Sog'lom Hayot Maslahatlari</h2>
+        <div class="card-grid">
+            <div class="card">
+                <div class="card-image">
+                    <img src="https://assets-us-01.kc-usercontent.com/3e01c88d-6d32-0086-9f07-7574b3104890/b7803811-4d5b-47b5-b9af-11f4bb20825d/man-sleeping-on-side.jpg?quality=75&auto=format"
+                        alt="">
+                </div>
+                <h3>Yaxshi Uyqu</h3>
+                <p>Kecha 7-9 soat uxlang. Muntazam uyqu rejimi tananing tiklanishi uchun juda muhim. Uyqudan oldin
+                    elektronika qurilmalaridan uzoqlashing.</p>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="https://www.drsumitz.com/public/uploads/product/231913950_13_09_2024_10_37_47.jpg" alt="">
+                </div>
+                <h3>Faol Hayot Tarzi</h3>
+                <p>Haftada kamida 150 daqiqa o'rtacha intensivlikdagi jismoniy mashqlar qiling. Lift o'rniga zinadan
+                    foydalaning, ko'proq yuring.</p>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="https://www.artofliving.org/sites/www.artofliving.org/files/styles/original_image/public/unity2/blog_image/woman_enjoys_meditation_practice.jpg?itok=dDNkqNY3"
+                        alt="">
+                </div>
+                <h3>Stress Boshqaruvi</h3>
+                <p>Kundalik meditatsiya va nafas mashqlari qiling. Stressdan qochish uchun sevimli mashg'ulotlaringiz
+                    bilan shug'ullaning. Ruhiy salomatlik juda muhim!</p>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="https://executiveleader.com/wp-content/uploads/2018/01/measure-progress-1.jpg" alt="">
+                </div>
+                <h3>Rivojlanishni Kuzating</h3>
+                <p>Maqsadlaringizni yozib boring, natijalaringizni muntazam o'lchang. Foto va o'lchovlar orqali
+                    o'zgarishlarni kuzating. Bu motivatsiyani oshiradi!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section class="container" id="register">
+        <h2 class="section-title">Ro'yxatdan O'tish</h2>
+        <form class="registration-form" id="registrationForm">
+            <div class="form-group">
+                <label for="fullName">Ism va Familiya *</label>
+                <input type="text" id="fullName" required>
+            </div>
+            <div class="form-group">
+                <label for="phone">Telefon Raqam *</label>
+                <input type="tel" id="phone" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email">
+            </div>
+            <div class="form-group">
+                <label for="age">Yosh *</label>
+                <input type="number" id="age" min="14" max="100" required>
+            </div>
+            <div class="form-group">
+                <label for="program">Dastur Turi *</label>
+                <select id="program" required>
+                    <option value="">Tanlang</option>
+                    <option value="strength">Kuch mashqlari</option>
+                    <option value="cardio">Kardio & Fitnes</option>
+                    <option value="yoga">Yoga & Pilates</option>
+                    <option value="crossfit">CrossFit</option>
+                    <option value="functional">Funktsional Trening</option>
+                    <option value="personal">Shaxsiy Murabbiy</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="goals">Maqsadlaringiz</label>
+                <textarea id="goals" rows="4"
+                    placeholder="Vazn yo'qotish, muskullar qurish, sog'lomlikni mustahkamlash..."></textarea>
+            </div>
+            <button type="submit" class="cta-button" style="width: 100%;">Ro'yxatdan O'tish</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div>
+                <h4>VitaForce Fitness</h4>
+                <p>Sog'lom hayot, kuchli tana - sizning yangi hayotingiz bu yerdan boshlanadi!</p>
+            </div>
+            <div>
+                <h4>Aloqa</h4>
+                <p>📞 +998 90 123 45 67</p>
+                <p>📧 info@vitaforce.uz</p>
+                <p>📍 Toshkent sh., Yunusobod tumani</p>
+            </div>
+            <div>
+                <h4>Ish Vaqti</h4>
+                <p>Dushanba - Juma: 06:00 - 22:00</p>
+                <p>Shanba - Yakshanba: 08:00 - 20:00</p>
+            </div>
+        </div>
+        <p style="margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--color-3);">
+            © 2024 VitaForce Fitness. Barcha huquqlar himoyalangan.
+        </p>
+    </footer>
+</body>
+
+<script src="./app.js"></script>
+
+</html>
